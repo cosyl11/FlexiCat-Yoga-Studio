@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="ro">
+ <head>
+  <meta charset="utf-8"/>
+  <meta name="author" content="Cosmina Leșe"/>
+  <meta name="keywords" content="yoga, relaxing, flexicat yoga, pilates, meditație"/>
+  <meta name="description" content="FlexiCat Yoga Studio, locul unde te relaxezi și îți regăsești echilibrul"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>
+   FlexiCat Yoga Studio
+  </title>
+  <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <style>
+
+   body {
+    height: 100%;
+    font-family: "Book Antiqua", "Arial";
+    font-size: 22px;
+    background-color: rgb(158, 128, 180);
+}
+
+.navbar-custom {
+    background-color: darkolivegreen;
+    color: white;
+    padding: 10px;
+}
+
+.navbar-brand {
+    text-align: left;
+    opacity: 50%;
+}
+
+.nav-link:hover {
+    background-color: rgb(129, 162, 71);
+}
+
+li {
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-right: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+.navbar-custom .nav-link,
+.navbar-custom .navbar-brand {
+    color: white;
+}
+
+.navbar-custom .navbar-toggler {
+    border-color: white;
+}
+
+.row img {
+    max-width: 100%;
+    max-height: 500px;
+}
+
+.carousel-photo {
+    width: 90%;
+    height: auto;
+    object-fit: contain;
+    margin: auto;
+    border-bottom: 10px solid darkolivegreen;
+}
+
+#flexicatCarousel {
+    background-color: darkolivegreen;
+}
+
+.content-image {
+    width: 100%;
+    height: fit-content;
+    object-fit: cover;
+}
+
+.lista-flexicat .list-group-item {
+    background-color: rgb(158, 128, 180);
+}
+
+.preturi {
+    border: 2px solid darkolivegreen;
+    text-align: center;
+    width: fit-content;
+    max-width: 90%;
+    padding: 15px;
+    margin: 20px auto;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card {
+    height: 100%;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body .btn {
+    margin-top: auto;
+}
+
+.social-link {
+    margin: 10px;
+    font-size: 26px;
+    color: white;
+    display: inline-block;
+}
+
+.social-link img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+footer {
+    background-color: darkolivegreen;
+    color: white;
+}
+
+  </style>
+ </head>
+ <body>
+  <nav class="navbar navbar-expand-lg navbar-custom p-2 sticky-top">
+   <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">
+     FlexiCat
+    </a>
+    <button aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarNav" data-bs-toggle="collapse" type="button">
+     <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+     <ul class="navbar-nav nav flex-column flex-md-row">
+      <li class="nav-item">
+       <a class="nav-link" href="#salon">
+        Salon
+       </a>
+      </li>
+      <li class="nav-item dropdown">
+       <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button">
+        Servicii
+       </a>
+       <ul class="dropdown-menu">
+        <li>
+         <a class="dropdown-item" href="#incepatori">
+          Yoga Începători
+         </a>
+        </li>
+        <li>
+         <a class="dropdown-item" href="#avansati">
+          Yoga Avansați
+         </a>
+        </li>
+        <li>
+         <a class="dropdown-item" href="#pilates">
+          Pilates
+         </a>
+        </li>
+        <li>
+         <a class="dropdown-item" href="#meditatii">
+          Meditație
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="#abonamente">
+        Abonamente
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="#contact">
+        Contact
+       </a>
+      </li>
+     </ul>
+    </div>
+   </div>
+  </nav>
+
+  <header>
+   <div class="container-fluid px-0">
+    <div class="row g-0">
+     <div class="col-12">
+      <div id="flexicatCarousel" class="carousel slide carousel-fade">
+       
+       <div class="carousel-inner">
+
+        <div class="carousel-item active">
+         <img class="d-block img-fluid mx-auto carousel-photo" src="pisica.jpg" alt="Pisică care se întinde"/>
+        </div>
+        <div class="carousel-item">
+         <img class="d-block img-fluid mx-auto carousel-photo" src="yoga.jpg" alt="Siluetă în poziție de yoga, pe malul mării, la apus"/>
+        </div>
+        <div class="carousel-item">
+         <img class="d-block img-fluid mx-auto carousel-photo" src="pilates.jpg" alt="Femeie în poziție de pilates, stând în mâini și stropi de apă de efect"/>
+        </div>
+        <div class="carousel-item">
+         <img class="d-block img-fluid mx-auto carousel-photo" src="meditatie.jpg" alt="Femeie îmbrăcată în alb, meditând."/>
+        </div>
+        <div class="carousel-item">
+         <img class="d-block img-fluid mx-auto carousel-photo" src="pilates1.jpeg" alt="Femeie în poziție de pilates, imagine mărită"/>
+        </div>
+
+         <button class="carousel-control-prev" type="button" data-bs-target="#flexicatCarousel" data-bs-slide="prev">
+         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+         <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#flexicatCarousel" data-bs-slide="next">
+         <span class="carousel-control-next-icon" aria-hidden="true"></span>
+         <span class="visually-hidden">Next</span>
+        </button>
+
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </header>
+
+  <div class="container py-5" id="home">
+   <div class="row">
+    <div class="col">
+     <h1>
+      Bine ai venit la FlexiCat Yoga!
+     </h1>
+     <h3>
+      Mișcare, echilibru și relaxare într-un singur loc
+     </h3>
+     <p>
+      Am creat un spațiu prietenos și relaxant, unde mișcarea se îmbină cu starea de bine. Aici nu există competiție sau presiunea de a fi perfect. 
+      Fiecare exercițiu este o oportunitate de a-ți descoperi propriul ritm și de a te reconecta cu tine.
+     </p>
+     <p>
+      La FlexiCat Yoga, fiecare pas contează, de la prima poziție de yoga până la cele mai complexe exerciții de flexibilitate și echilibru.
+      Instructorii noștri te vor ghida pe parcursul fiecărei sesiuni, adaptând exercițiile în funcție de nivelul și obiectivele tale.
+     </p>
+     <h3>
+      Descoperă o nouă formă de relaxare!
+     </h3>
+     <p>
+      Alege dintre cursurile noastre de yoga pentru începători, yoga pentru avansați, pilates și meditație. 
+      Fie că preferi o sesiune energică sau câteva momente de liniște, la FlexiCat Yoga vei găsi activitatea potrivită pentru tine.
+     </p>
+     <p>
+      întinde-te, respiră adânc și lasă grijile deoparte. Flexibilitatea începe cu primul pas!
+     </p>
+    </div>
+   </div>
+   <div class="row align-items-center g-4 mt-3">
+    <div class="col-md-6">
+     <p>
+      La FlexiCat Yoga, credem că fiecare persoană merită să își găsească echilibrul dintre corp și minte. Indiferent dacă îți dorești să devii
+      mai flexibil, să îți îmbunătățești postura, să scapi de stres sau pur și simplu să te bucuri de câteva momente de liniște, studioul
+      nostru este locul perfect pentru tine.
+     </p>
+    </div>
+    <div class="col-md-6">
+     <img class="content-image rounded" src="yoga-natura.jpg" alt="Două femei care fac yoga în natură, lângă un lac"/>
+    </div>
+   </div>
+  </div>
+  
+  <div class="container py-5" id="salon">
+   <div class="row">
+    <div class="col">
+     <h2>
+      Descoperă studioul FlexiCat Yoga
+     </h2>
+     <p>
+      FlexiCat Yoga este mai mult decât un simplu studio de yoga. Este un loc dedicat relaxării, 
+      mișcării și dezvoltării personale, unde fiecare vizitator este încurajat să se simtă confortabil și să își descopere propriul echilibru.
+     </p>
+     <p>
+      Studioul nostru a fost amenajat pentru a crea o atmosferă caldă și primitoare. Lumina naturală, culorile liniștitoare,
+      muzica ambientală și decorul minimalist contribuie la transformarea fiecărei vizite într-o experiență plăcută.
+     </p>
+     <p>
+      Spațiul este organizat astfel încât să ofere suficient loc pentru exerciții individuale și activități de grup. 
+      Punem la dispoziția participanților saltele de yoga, blocuri de susținere, benzi elastice și alte accesorii necesare pentru desfășurarea cursurilor.
+     </p>
+    </div>
+   </div>
+   <div class="row g-4 mt-4 align-items-center">
+    <div class="col-md-6">
+     <h3>
+      Un spațiu pentru toată lumea
+     </h3>
+     <p>
+      Indiferent de vârstă sau de experiența anterioară, la FlexiCat Yoga ești binevenit. 
+      Cursurile noastre sunt organizate pe diferite niveluri de dificultate, astfel încât fiecare participant să poată progresa în propriul ritm.
+     </p>
+     <p>
+      Ne dorim să construim o comunitate în care oamenii să se simtă acceptați, motivați și încurajați să adopte un stil de viață mai activ și mai echilibrat.
+     </p>
+    </div>
+    <div class="col-md-6">
+     <img alt="Două femei într-o poziție de yoga în pereche" class="content-image rounded" src="yoga-pair.jpg"/>
+    </div>
+   </div>
+   <div class="row mt-4">
+    <div class="col-md-6">
+     <h3>
+      De ce să alegi FlexiCat Yoga?
+     </h3>
+     <ul class="list-group list-group-flush lista-flexicat">
+      <li class="list-group-item">
+       Instructori prietenoși și atenți la nevoile participanților.
+      </li>
+      <li class="list-group-item">
+       Cursuri adaptate pentru începători și avansați.
+      </li>
+      <li class="list-group-item">
+       Atmosferă relaxantă și spațiu confortabil.
+      </li>
+      <li class="list-group-item">
+       Echipamente și accesorii disponibile în studio.
+      </li>
+      <li class="list-group-item">
+       Grupe restrânse pentru o experiență mai personală.
+      </li>
+      <li class="list-group-item">
+       Abonamente flexibile și prețuri accesibile.
+      </li>
+      <li class="list-group-item">
+       Activități care îmbină mișcarea cu relaxarea.
+      </li>
+     </ul>
+    </div>
+   </div>
+  </div>
+  
+  <div class="container py-5">
+   <div class="row mb-4">
+    <div class="col">
+     <h2>
+      Serviciile noastre
+     </h2>
+     <p>
+      La FlexiCat Yoga, îți oferim o varietate de cursuri concepute pentru a răspunde nevoilor și obiectivelor tale.
+      De la exerciții ușoare de întindere până la antrenamente complexe și tehnici de relaxare, 
+      fiecare activitate este gândită pentru a te ajuta să te simți mai bine.
+     </p>
+    </div>
+   </div>
+
+   <div class="row g-4">
+    <div class="col-12" id="incepatori">
+     <h3>
+      Yoga pentru începători
+     </h3>
+     <div class="row align-items-center g-4 mb-3">
+      <div class="col-md-6">
+       <p>
+        Nu ai mai practicat niciodată yoga? Nicio problemă!
+        Cursurile noastre pentru începători sunt special concepute pentru persoanele care vor să descopere această activitate într-un mediu relaxat și prietenos.
+       </p>
+      </div>
+      <div class="col-md-6">
+       <img class="content-image rounded" src="yoga-woman1.jpg" alt="Femeie în poziție ușoară de yoga"/>
+      </div>
+     </div>
+     <p>
+      în cadrul ședințelor vei învăța pozițiile de bază, tehnici simple de respirație 
+      și exerciții de întindere care contribuie la îmbunătățirea flexibilității, mobilității și posturii.
+     </p>
+     <p>
+      Fiecare exercițiu este explicat pas cu pas, iar instructorii îți vor oferi îndrumare pentru a executa mișcările corect și confortabil. 
+      Nu trebuie să fii deja flexibil pentru a începe yoga. Tot ce ai nevoie este puțină curiozitate și dorința de a încerca ceva nou.
+     </p>
+     <div class="col-md-6">
+     <h4>
+      Ce vei descoperi la acest curs?
+     </h4>
+     <ul class="list-group list-group-flush lista-flexicat">
+      <li class="list-group-item">
+       Pozițiile fundamentale din yoga.
+      </li>
+      <li class="list-group-item">
+       Exerciții pentru flexibilitate și mobilitate.
+      </li>
+      <li class="list-group-item">
+       Tehnici de respirație și relaxare.
+      </li>
+      <li class="list-group-item">
+       Metode pentru îmbunătățirea echilibrului.
+      </li>
+      <li class="list-group-item">
+       Mișcări pentru o postură mai bună.
+      </li>
+     </ul>
+     </div>
+     <div class="preturi">
+     <h4>
+      Prețuri
+     </h4>
+     <p>
+      Ședință individuală (60 minute): 45 lei
+     </p>
+     <p>
+      Abonament 4 ședințe: 160 lei
+     </p>
+     <p>
+      Abonament 8 ședințe: 290 lei
+     </p>
+     <p>
+      Abonament 12 ședințe: 400 lei
+     </p>
+     </div>
+     <p>
+      Prima experiență cu yoga poate fi începutul unei rutine care îți aduce mai multă energie, echilibru și încredere în propriul corp.
+     </p>
+    </div>
+    <div class="col-12" id="avansati">
+     <h3>
+      Yoga pentru avansați
+     </h3>
+     <div class="row align-items-center g-4 mb-3">
+      <div class="col-md-6">
+       <p>
+        Dacă ai deja experiență în yoga și îți dorești să îți depășești limitele, cursurile pentru avansați sunt alegerea ideală. 
+        Aceste sesiuni pun accent pe dezvoltarea forței, flexibilității, stabilității și concentrării.
+       </p>
+      </div>
+      <div class="col-md-6">
+       <img class="content-image rounded" src="acro-yoga-architecture.jpg" alt="Trei persoane într-o poziție de yoga avansată, într-un oraș"/>
+      </div>
+     </div>
+     <p>
+      Antrenamentele includ poziții mai complexe, tranziții dinamice și exerciții care necesită un control mai bun al corpului. 
+      Vei avea oportunitatea să îți perfecționezi tehnica, să explorezi noi poziții și să îți dezvolți rezistența fizică.
+     </p>
+     <p>
+      Instructorii noștri te vor încuraja să progresezi treptat, respectându-ți limitele și acordând atenție execuției corecte a fiecărei mișcări. 
+      Scopul nu este perfecțiunea, ci evoluția constantă și descoperirea propriului potențial.
+     </p>
+     <div class="col-md-6">
+     <h4>
+      Ce include acest curs?
+     </h4>
+     <ul class="list-group list-group-flush lista-flexicat">
+      <li class="list-group-item">
+       Poziții avansate de yoga.
+      </li>
+      <li class="list-group-item">
+       Exerciții pentru forță și rezistență.
+      </li>
+      <li class="list-group-item">
+       Tehnici avansate de echilibru.
+      </li>
+      <li class="list-group-item">
+       Tranziții fluide între poziții.
+      </li>
+      <li class="list-group-item">
+       Exerciții de respirație și concentrare.
+      </li>
+      <li class="list-group-item">
+       Dezvoltarea controlului corporal.
+      </li>
+     </ul>
+     </div>
+     <div class="preturi">
+     <h4>
+      Prețuri
+     </h4>
+     <p>
+      Ședință individuală (75 minute): 60 lei
+     </p>
+     <p>
+      Abonament 4 ședințe: 220 lei
+     </p>
+     <p>
+      Abonament 8 ședințe: 400 lei
+     </p>
+     <p>
+      Abonament 12 ședințe: 560 lei
+     </p>
+     </div>
+     <p>
+      Descoperă cât de departe poți ajunge atunci când îmbini disciplina, răbdarea și pasiunea pentru mișcare.
+     </p>
+    </div>
+   </div>
+   
+   <div class="row g-4 mt-4">
+    <div class="col-12" id="pilates">
+     <h3>
+      Pilates
+     </h3>
+     <div class="row align-items-center g-4 mb-3">
+      <div class="col-md-6">
+       <p>
+        Pilates este alegerea perfectă pentru persoanele care își doresc să își tonifieze musculatura, 
+        să își îmbunătățească postura și să dezvolte un control mai bun asupra mișcărilor.
+       </p>
+      </div>
+      <div class="col-md-6">
+       <img class="content-image rounded" src="pilates2.jpg" alt="Femeie în poziție de pilates"/>
+      </div>
+     </div>
+     <p>
+      Cursurile noastre combină exerciții de forță, mobilitate și stabilitate, cu accent pe musculatura abdomenului, a spatelui și a zonei pelviene.
+     </p>
+     <p>
+      Spre deosebire de antrenamentele foarte intense, Pilates pune accent pe calitatea mișcărilor, respirație și execuție controlată. 
+      Exercițiile pot fi adaptate în funcție de nivelul fiecărui participant, fiind potrivite atât pentru începători, cât și pentru persoanele active.
+     </p>
+     <p>
+      Prin practicarea regulată, poți observa îmbunătățiri ale stabilității, coordonării și flexibilității. 
+      în plus, fiecare sesiune reprezintă o ocazie excelentă de a te desprinde de rutina zilnică.
+     </p>
+     <div class="col-md-6">
+     <h4>
+      Ce include acest curs?
+     </h4>
+     <ul class="list-group list-group-flush lista-flexicat">
+      <li class="list-group-item">
+       Exerciții pentru tonifierea musculaturii.
+      </li>
+      <li class="list-group-item">
+       Antrenamente pentru abdomen și spate.
+      </li>
+      <li class="list-group-item">
+       Exerciții de stabilitate și coordonare.
+      </li>
+      <li class="list-group-item">
+       Mișcări pentru flexibilitate și mobilitate.
+      </li>
+      <li class="list-group-item">
+       Tehnici pentru îmbunătățirea posturii.
+      </li>
+      <li class="list-group-item">
+       Exerciții de respirație controlată.
+      </li>
+     </ul>
+     </div>
+     <div class="preturi">
+     <h4>
+      Prețuri
+     </h4>
+     <p>
+      Ședință individuală (60 minute): 50 lei
+     </p>
+     <p>
+      Abonament 4 ședințe: 180 lei
+     </p>
+     <p>
+      Abonament 8 ședințe: 330 lei
+     </p>
+     <p>
+      Abonament 12 ședințe: 460 lei
+     </p>
+     </div>
+     <p>
+      Cu fiecare antrenament, faci un pas spre un corp mai puternic, o postură mai bună și o stare generală de bine.
+     </p>
+    </div>
+    <div class="col-12" id="meditatii">
+     <h3>
+      Meditație și relaxare
+     </h3>
+     <div class="row align-items-center g-4 mb-3">
+      <div class="col-md-6">
+       <p>
+        într-o lume în care totul se întâmplă foarte repede, câteva momente de liniște pot face diferența. 
+        Sesiunile de meditație de la FlexiCat Yoga sunt create pentru persoanele care își doresc să se relaxeze, 
+        să își îmbunătățească atenția și să se reconecteze cu propriile gânduri.
+       </p>
+      </div>
+      <div class="col-md-6">
+       <img class="content-image rounded" src="session.jpg" alt="Oameni într-o sală, meditând"/>
+      </div>
+     </div>
+     <p>
+      în timpul cursurilor vei descoperi exerciții de respirație, 
+      tehnici de relaxare ghidată și metode simple de concentrare asupra momentului prezent.
+     </p>
+     <p>
+      Nu ai nevoie de experiență anterioară. Instructorii noștri te vor ghida într-o atmosferă liniștită, 
+      în care poți explora meditația fără presiune sau așteptări.
+     </p>
+     <p>
+      Fiecare sesiune este o invitație de a lua o pauză de la agitația cotidiană și de a acorda mai multă atenție propriei stări de bine.
+     </p>
+     <div class="col-md-6">
+     <h4>
+      Ce include acest curs?
+     </h4>
+     <ul class="list-group list-group-flush lista-flexicat">
+      <li class="list-group-item">
+       Meditație ghidată pentru începători.
+      </li>
+      <li class="list-group-item">
+       Exerciții de respirație conștientă.
+      </li>
+      <li class="list-group-item">
+       Tehnici de relaxare profundă.
+      </li>
+      <li class="list-group-item">
+       Exerciții pentru concentrare și atenție.
+      </li>
+      <li class="list-group-item">
+       Momente de liniște și reflecție personală.
+      </li>
+      <li class="list-group-item">
+       Introducere în practicile de mindfulness.
+      </li>
+     </ul>
+     </div>
+     <div class="preturi">
+     <h4>
+      Prețuri
+     </h4>
+     <p>
+      Ședință individuală (45 minute): 35 lei
+     </p>
+     <p>
+      Abonament 4 ședințe: 120 lei
+     </p>
+     <p>
+      Abonament 8 ședințe: 220 lei
+     </p>
+     <p>
+      Abonament 12 ședințe: 300 lei
+     </p>
+     </div>
+     <p>
+      Oprește-te pentru câteva momente, respiră și redescoperă bucuria lucrurilor simple. 
+      Uneori, cel mai important lucru pe care îl poți face este să îți oferi timp pentru tine.
+     </p>
+    </div>
+   </div>
+   
+   <div class="row mt-5">
+    <div class="col">
+     <h2>
+      Găsește cursul potrivit pentru tine!
+     </h2>
+     <p>
+      Fiecare persoană are propriile obiective, iar la FlexiCat Yoga ne dorim să te ajutăm să găsești activitatea care ți se potrivește. 
+      Poți alege un singur tip de curs sau poți combina yoga, pilates și meditația pentru o experiență cât mai variată.
+     </p>
+     <p>
+      Indiferent dacă vrei să îți îmbunătățești flexibilitatea, să îți dezvolți forța sau să te bucuri de mai multă liniște,
+      suntem aici să te însoțim la fiecare pas.
+     </p>
+     <h3>
+      FlexiCat Yoga - Stretch, breathe, repeat!
+     </h3>
+     <p>
+      Descoperă bucuria mișcării într-un spațiu în care relaxarea și energia se întâlnesc.
+      Alege cursul preferat și începe chiar astăzi!
+     </p>
+     <a href="#home">
+      înapoi la început
+     </a>
+    </div>
+   </div>
+  </div>
+  <div class="container py-5" id="abonamente">
+   <div class="row">
+    <div class="col-12">
+     <h2>
+      Abonamente și oferte
+     </h2>
+     <p>
+      Alege cursul care ți se potrivește. Mai jos găsești tarifele pentru o ședință, iar în secțiunea Servicii poți vedea și prețurile abonamentelor.
+     </p>
+    </div>
+   </div>
+   <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+    <div class="col">
+     <div class="card">
+    <img alt="Femei luând parte la un curs de yoga de începători" class="card-img-top" src="yoga2.jpg"/>
+      <div class="card-body">
+       <h3 class="card-title h5">
+        Yoga începători
+       </h3>
+       <p class="card-text">
+        învață pozițiile de bază într-un ritm relaxat.
+       </p>
+       <p>
+        <strong>
+         45 lei / ședință
+        </strong>
+       </p>
+       <a class="btn btn-success" href="#incepatori">
+        Detalii
+       </a>
+      </div>
+     </div>
+    </div>
+    <div class="col">
+     <div class="card">
+      <img alt="Două persoane practicând yoga avansată" class="card-img-top" src="yoga3.jpg"/>
+      <div class="card-body">
+       <h3 class="card-title h5">
+        Yoga avansați
+       </h3>
+       <p class="card-text">
+        Perfecționează-ți tehnica și echilibrul.
+       </p>
+       <p>
+        <strong>
+         60 lei / ședință
+        </strong>
+       </p>
+       <a class="btn btn-success" href="#avansati">
+        Detalii
+       </a>
+      </div>
+     </div>
+    </div>
+    <div class="col">
+     <div class="card">
+      <img alt="Două figurine de broscuțe în poziții de pilates" class="card-img-top" src="pilates4.jpg"/>
+      <div class="card-body">
+       <h3 class="card-title h5">
+        Pilates
+       </h3>
+       <p class="card-text">
+        Exerciții pentru mobilitate și postură.
+       </p>
+       <p>
+        <strong>
+         50 lei / ședință
+        </strong>
+       </p>
+       <a class="btn btn-success" href="#pilates">
+        Detalii
+       </a>
+      </div>
+     </div>
+    </div>
+    <div class="col">
+     <div class="card">
+      <img alt="Imagine simbolică colorată a meditației" class="card-img-top" src="meditatie1.jpg"/>
+      <div class="card-body">
+       <h3 class="card-title h5">
+        Meditație
+       </h3>
+       <p class="card-text">
+        Respiră, relaxează-te și regăsește-ți liniștea.
+       </p>
+       <p>
+        <strong>
+         35 lei / ședință
+        </strong>
+       </p>
+       <a class="btn btn-success" href="#meditatii">
+        Detalii
+       </a>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <footer class="py-4" id="contact">
+   <div class="container">
+    <div class="row g-4">
+     <div class="col-md-6">
+      <h2 class="h4 text-white">
+       Contact
+      </h2>
+      <p>
+       Email: flexicatyoga@gmail.com
+       <br/>
+       Telefon: 0747668945
+       <br/>
+       Adresă: Str Florilor nr 3, Cluj-Napoca, România
+      </p>
+     </div>
+     <div class="col-md-6">
+      <h3 class="h4 text-white">
+       Social media
+      </h3>
+      <p>
+    Ne găsești și pe rețelele sociale:
+</p>
+<a aria-label="Instagram" class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+    <img src="instagram.png" alt="Instagram">
+</a>
+<a aria-label="Facebook" class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+    <img src="facebook.png" alt="Facebook">
+</a>
+<a aria-label="TikTok" class="social-link" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">
+    <img src="tik-tok.png" alt="TikTok">
+</a>
+     </div>
+    </div>
+    <div class="row mt-3">
+     <div class="col-12">
+      <p class="mb-0">
+       @ 2026 FlexiCat Yoga. Toate drepturile rezervate.
+      </p>
+     </div>
+    </div>
+   </div>
+  </footer>
+  <script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu">
+  </script>
+ </body>
+</html>
